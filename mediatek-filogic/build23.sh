@@ -73,6 +73,21 @@ PACKAGES="$PACKAGES luci-i18n-samba4-zh-cn"
 # 第三方软件包 合并
 # ======== shell/custom-packages.sh =======
 PACKAGES="$PACKAGES $CUSTOM_PACKAGES"
+PACKAGES="$PACKAGES luci-app-openclash
+PACKAGES="$PACKAGES luci-app-easytier
+PACKAGES="$PACKAGES luci-app-lucky
+PACKAGES="$PACKAGES luci-app-wol
+PACKAGES="$PACKAGES luci-app-nlbwmon
+PACKAGES="$PACKAGES luci-app-adguardhome
+PACKAGES="$PACKAGES luci-app-mosdns
+PACKAGES="$PACKAGES luci-app-sqm
+PACKAGES="$PACKAGES luci-app-turboacc
+PACKAGES="$PACKAGES luci-app-passwall
+PACKAGES="$PACKAGES luci-app-homeproxy
+PACKAGES="$PACKAGES luci-app-samba4
+PACKAGES="$PACKAGES luci-app-ddns
+PACKAGES="$PACKAGES luci-app-ttyd
+PACKAGES="$PACKAGES luci-app-filebrowser
 
 # 判断是否需要编译 Docker 插件
 if [ "$INCLUDE_DOCKER" = "yes" ]; then
